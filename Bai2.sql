@@ -1,0 +1,15 @@
+CREATE TABLE SHIPPERS (
+    ShipperID INT PRIMARY KEY AUTO_INCREMENT,
+    ShipperName VARCHAR(255),
+    Phone VARCHAR(20)
+);
+
+INSERT INTO SHIPPERS (ShipperName, Phone)
+VALUES
+	('Giao Hàng Nhanh', '0901234567');
+
+INSERT INTO SHIPPERS (ShipperName, Phone)
+VALUES ('Viettel Post', '03893824324');
+
+-- Thiếu dấu ' ở sau chữ Nhanh
+-- Thiếu ShipperName, Phone chỉ truyền giá trị 1 cột nên bị null
